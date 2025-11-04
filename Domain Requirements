@@ -1,0 +1,19 @@
+1.Domain Requirements:
+Definition: Domain requirements are specific to the domain or industry in which the software operates.
+Examples:
+Healthcare: The software must comply with HIPAA regulations for handling patient data.
+Finance: The system should adhere to GAAP standards for financial reporting.
+E-commerce: The software should support various payment gateways like PayPal, Stripe, and credit cards.
+Explanation: Domain requirements reflect the unique needs and constraints of a particular industry.
+
+2. Benefits of using an RTM:
+Ensures full test coverage: Guarantees that every requirement has at least one test case.
+Tracks and verifies functionality: Helps in identifying any requirements or functionalities that have been
+missed during testing.
+Provides a complete audit trail: Documents the relationship between requirements and their
+implementation and verification.
+Supports change management: Makes it easier to see the impact of changes to requirements on other
+parts of the project.
+Aids in project management: Helps in project planning, task separation, and tracking progress.
+Improves collaboration: Makes traceability accessible to all team members, helping to identify gaps and
+risks early
